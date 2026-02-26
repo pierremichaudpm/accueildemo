@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90">
+  <rect width="320" height="90" rx="8" fill="transparent"/>
+  <circle cx="45" cy="45" r="30" fill="#6CBAC7" opacity="0.9"/>
+  <circle cx="45" cy="45" r="20" fill="#263164"/>
+  <circle cx="45" cy="45" r="10" fill="#6CBAC7"/>
+  <text x="90" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Centre de jour</text>
+  <text x="90" y="65" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#CCE8E5">Services en itinérance</text>
+</svg>
